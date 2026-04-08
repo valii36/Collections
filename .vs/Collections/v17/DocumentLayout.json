@@ -1,0 +1,144 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\teyfu\\source\\repos\\Collections\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F1562D8B-5E10-40F3-8D23-87CEAEEBD3D2}|Collections\\Collections.csproj|c:\\users\\teyfu\\source\\repos\\collections\\collections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1562D8B-5E10-40F3-8D23-87CEAEEBD3D2}|Collections\\Collections.csproj|solutionrelative:collections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1562D8B-5E10-40F3-8D23-87CEAEEBD3D2}|Collections\\Collections.csproj|c:\\users\\teyfu\\source\\repos\\collections\\collections\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1562D8B-5E10-40F3-8D23-87CEAEEBD3D2}|Collections\\Collections.csproj|solutionrelative:collections\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1562D8B-5E10-40F3-8D23-87CEAEEBD3D2}|Collections\\Collections.csproj|c:\\users\\teyfu\\source\\repos\\collections\\collections\\confilictexecption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1562D8B-5E10-40F3-8D23-87CEAEEBD3D2}|Collections\\Collections.csproj|solutionrelative:collections\\confilictexecption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1562D8B-5E10-40F3-8D23-87CEAEEBD3D2}|Collections\\Collections.csproj|c:\\users\\teyfu\\source\\repos\\collections\\collections\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1562D8B-5E10-40F3-8D23-87CEAEEBD3D2}|Collections\\Collections.csproj|solutionrelative:collections\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1562D8B-5E10-40F3-8D23-87CEAEEBD3D2}|Collections\\Collections.csproj|c:\\users\\teyfu\\source\\repos\\collections\\collections\\bookextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1562D8B-5E10-40F3-8D23-87CEAEEBD3D2}|Collections\\Collections.csproj|solutionrelative:collections\\bookextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1562D8B-5E10-40F3-8D23-87CEAEEBD3D2}|Collections\\Collections.csproj|c:\\users\\teyfu\\source\\repos\\collections\\collections\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1562D8B-5E10-40F3-8D23-87CEAEEBD3D2}|Collections\\Collections.csproj|solutionrelative:collections\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1562D8B-5E10-40F3-8D23-87CEAEEBD3D2}|Collections\\Collections.csproj|c:\\users\\teyfu\\source\\repos\\collections\\collections\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1562D8B-5E10-40F3-8D23-87CEAEEBD3D2}|Collections\\Collections.csproj|solutionrelative:collections\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IBookService.cs",
+              "DocumentMoniker": "C:\\Users\\teyfu\\source\\repos\\Collections\\Collections\\IBookService.cs",
+              "RelativeDocumentMoniker": "Collections\\IBookService.cs",
+              "ToolTip": "C:\\Users\\teyfu\\source\\repos\\Collections\\Collections\\IBookService.cs",
+              "RelativeToolTip": "Collections\\IBookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T07:16:46.214Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\teyfu\\source\\repos\\Collections\\Collections\\BookService.cs",
+              "RelativeDocumentMoniker": "Collections\\BookService.cs",
+              "ToolTip": "C:\\Users\\teyfu\\source\\repos\\Collections\\Collections\\BookService.cs",
+              "RelativeToolTip": "Collections\\BookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T07:18:54.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\teyfu\\source\\repos\\Collections\\Collections\\BookExtensions.cs",
+              "RelativeDocumentMoniker": "Collections\\BookExtensions.cs",
+              "ToolTip": "C:\\Users\\teyfu\\source\\repos\\Collections\\Collections\\BookExtensions.cs",
+              "RelativeToolTip": "Collections\\BookExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T07:30:05.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\teyfu\\source\\repos\\Collections\\Collections\\Genre.cs",
+              "RelativeDocumentMoniker": "Collections\\Genre.cs",
+              "ToolTip": "C:\\Users\\teyfu\\source\\repos\\Collections\\Collections\\Genre.cs",
+              "RelativeToolTip": "Collections\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T07:15:34.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\teyfu\\source\\repos\\Collections\\Collections\\Book.cs",
+              "RelativeDocumentMoniker": "Collections\\Book.cs",
+              "ToolTip": "C:\\Users\\teyfu\\source\\repos\\Collections\\Collections\\Book.cs",
+              "RelativeToolTip": "Collections\\Book.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T07:12:52.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\teyfu\\source\\repos\\Collections\\Collections\\Program.cs",
+              "RelativeDocumentMoniker": "Collections\\Program.cs",
+              "ToolTip": "C:\\Users\\teyfu\\source\\repos\\Collections\\Collections\\Program.cs",
+              "RelativeToolTip": "Collections\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T07:11:58.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConfilictExecption.cs",
+              "DocumentMoniker": "C:\\Users\\teyfu\\source\\repos\\Collections\\Collections\\ConfilictExecption.cs",
+              "RelativeDocumentMoniker": "Collections\\ConfilictExecption.cs",
+              "ToolTip": "C:\\Users\\teyfu\\source\\repos\\Collections\\Collections\\ConfilictExecption.cs",
+              "RelativeToolTip": "Collections\\ConfilictExecption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T08:35:36.378Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
